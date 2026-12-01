@@ -6,3 +6,4 @@
 *.go text eol=lf
 *.py text eol=lf
 *.rego text eol=lf
+

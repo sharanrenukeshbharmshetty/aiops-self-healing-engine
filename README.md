@@ -355,3 +355,4 @@ Planned ADRs under `docs/adr/`:
 - **Hybrid Retrieval:** Cormack et al., *"Reciprocal Rank Fusion outperforms Condorcet and individual rank learning methods"*, SIGIR 2009.
 - **SLO Alerting & Canary/Chaos:** Beyer et al., *"The Site Reliability Workbook"*, Chapter *"Alerting on SLOs"*, O'Reilly 2018.
 - **Canary Analysis & Chaos:** Netflix/Google Kayenta Automated Canary Analysis; Basiri et al., *"Chaos Engineering"*, IEEE Software 2016.
+
