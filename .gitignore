@@ -1,0 +1,12 @@
+﻿# Secrets & local env
+.env
+infra/compose/.env
+
+# Python local venv & caches
+.venv/
+__pycache__/
+*.pyc
+
+# Go build outputs
+ingest/bin/
+*.exe

@@ -1,0 +1,8 @@
+* text=auto
+*.pdf binary
+*.png binary
+*.sh text eol=lf
+*.sql text eol=lf
+*.go text eol=lf
+*.py text eol=lf
+*.rego text eol=lf
